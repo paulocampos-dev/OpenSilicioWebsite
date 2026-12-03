@@ -10,13 +10,14 @@ import TitleBlockBar from '../components/design/TitleBlockBar'
 const quickStart = [
   { n: '01', title: 'Trilha de aprendizado', desc: 'Siga um caminho guiado e comece pela base certa.', to: '/educacao', label: 'Educação' },
   { n: '02', title: 'Explorar wiki', desc: 'Busque termos e conceitos essenciais rapidamente.', to: '/wiki', label: 'Wiki' },
-  { n: '03', title: 'Fazer o curso', desc: 'Projeto Digital: do primeiro transistor ao chip, aula por aula.', to: '/cursos', label: 'Cursos' },
+  { n: '03', title: 'Fazer um curso', desc: 'Projeto Digital ou Projeto Analógico: do primeiro transistor ao chip, aula por aula.', to: '/cursos', label: 'Cursos' },
 ]
 
 // Só o que já existe no site, cada cartão com um número e um link. Blog,
 // projetos e eventos voltam para cá quando tiverem conteúdo publicado.
 const offerings = [
-  { title: 'Curso Projeto Digital', desc: 'Do primeiro transistor a um chip pronto para fabricação. Dois módulos no ar, oito aulas, com quiz.', to: '/cursos', label: 'Cursos' },
+  { title: 'Curso Projeto Digital', desc: 'Do primeiro transistor a um chip pronto para fabricação, em Verilog. Seis módulos, com quiz no fim de cada aula.', to: '/cursos/projeto-digital', label: 'Ver curso' },
+  { title: 'Curso Projeto Analógico', desc: 'Esquemático, simulação, layout e verificação de um circuito analógico, até a submissão ao Tiny Tapeout.', to: '/cursos/projeto-analogico', label: 'Ver curso' },
   { title: 'Trilha de educação', desc: 'Sete textos em sequência, do inversor ao fluxo RTL-GDS, para ler na ordem ou consultar.', to: '/educacao', label: 'Educação' },
   { title: 'Wiki técnica', desc: '27 verbetes em português, ligados de dentro das aulas e dos textos.', to: '/wiki', label: 'Wiki' },
 ]
@@ -141,7 +142,7 @@ export default function Landing() {
         <Box className="caption-rule" sx={{ mb: 3 }} />
         <Grid container spacing={4}>
           {offerings.map((item) => (
-            <Grid key={item.title} size={{ xs: 12, sm: 6, md: 4 }}>
+            <Grid key={item.title} size={{ xs: 12, sm: 6, md: 3 }}>
               <BlueprintFrame sx={{ p: 3, height: '100%' }}>
                 <Typography component="h3" sx={{ fontFamily: 'var(--font-heading)', fontWeight: 600, fontSize: '22px', lineHeight: '24px', letterSpacing: '.02em', textTransform: 'uppercase' }}>
                   {item.title}
