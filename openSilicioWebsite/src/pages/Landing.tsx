@@ -18,7 +18,7 @@ const quickStart = [
 const offerings = [
   { title: 'Curso Projeto Digital', desc: 'Do primeiro transistor a um chip pronto para fabricação, em Verilog. Seis módulos, com quiz no fim de cada aula.', to: '/cursos/projeto-digital', label: 'Ver curso' },
   { title: 'Curso Projeto Analógico', desc: 'Esquemático, simulação, layout e verificação de um circuito analógico, até a submissão ao Tiny Tapeout.', to: '/cursos/projeto-analogico', label: 'Ver curso' },
-  { title: 'Trilha de educação', desc: 'Sete textos em sequência, do inversor ao fluxo RTL-GDS, para ler na ordem ou consultar.', to: '/educacao', label: 'Educação' },
+  { title: 'Trilha de educação', desc: 'Textos em sequência, do inversor ao Tiny Tapeout, para ler na ordem ou consultar.', to: '/educacao', label: 'Educação' },
   { title: 'Wiki técnica', desc: '27 verbetes em português, ligados de dentro das aulas e dos textos.', to: '/wiki', label: 'Wiki' },
 ]
 
